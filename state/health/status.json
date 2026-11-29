@@ -340,7 +340,7 @@
   "severity": "SEV-4"
  },
  "worker:daily_pulse": {
-  "ok": true,
+  "ok": false,
   "severity": "SEV-2"
  },
  "worker:day_series": {
