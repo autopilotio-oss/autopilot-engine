@@ -1,0 +1,57 @@
+[
+ {
+  "id": "story-2026-11-30-tip",
+  "group": "stories-2026-11-30",
+  "at": "2026-11-30T10:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-11-30-tip.jpg"
+  ],
+  "text": "AI tip: Paste any long email into Claude and type: \"Explain this in 3 sentences. What do I need to do?\""
+ },
+ {
+  "id": "story-2026-11-30-quiz",
+  "group": "stories-2026-11-30",
+  "at": "2026-11-30T12:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-11-30-quiz.jpg"
+  ],
+  "text": "Quiz: Before paying a hospital bill, ask for the..."
+ },
+ {
+  "id": "story-2026-11-30-answer",
+  "group": "stories-2026-11-30",
+  "at": "2026-11-30T14:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-11-30-answer.jpg"
+  ],
+  "text": "Quiz answer: Itemized bill. The {itemized bill} shows every charge, so you and Claude can catch duplicates and errors."
+ },
+ {
+  "id": "story-2026-11-30-fact",
+  "group": "stories-2026-11-30",
+  "at": "2026-11-30T16:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-11-30-fact.jpg"
+  ],
+  "text": "Everyday fix: Claude can sort your spending for you. Paste a month of transactions. It groups them and shows where the money actually went."
+ },
+ {
+  "id": "story-2026-11-30-poll",
+  "group": "stories-2026-11-30",
+  "at": "2026-11-30T18:00:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-11-30-poll.jpg"
+  ],
+  "text": "Poll: AI in your business this year? A) Already using it B) Starting now"
+ }
+]
