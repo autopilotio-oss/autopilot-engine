@@ -1,0 +1,57 @@
+[
+ {
+  "id": "story-2026-12-03-tip",
+  "group": "stories-2026-12-03",
+  "at": "2026-12-03T10:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-03-tip.jpg"
+  ],
+  "text": "AI tip: Snap a photo of a receipt and ask: \"Turn this into an expense list.\""
+ },
+ {
+  "id": "story-2026-12-03-quiz",
+  "group": "stories-2026-12-03",
+  "at": "2026-12-03T12:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-03-quiz.jpg"
+  ],
+  "text": "Quiz: Chatbot vs AI agent. What's the difference?"
+ },
+ {
+  "id": "story-2026-12-03-answer",
+  "group": "stories-2026-12-03",
+  "at": "2026-12-03T14:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-03-answer.jpg"
+  ],
+  "text": "Quiz answer: A chatbot answers. An agent does the work.. {Agents take action,} like checking your credit every month or drafting every reply."
+ },
+ {
+  "id": "story-2026-12-03-fact",
+  "group": "stories-2026-12-03",
+  "at": "2026-12-03T16:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-03-fact.jpg"
+  ],
+  "text": "Everyday fix: Claude can help you reply without the drama. Paste the message and say what you want to happen. It gives you a calm reply."
+ },
+ {
+  "id": "story-2026-12-03-poll",
+  "group": "stories-2026-12-03",
+  "at": "2026-12-03T18:00:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-03-poll.jpg"
+  ],
+  "text": "Poll: Would you let AI draft your replies? A) Yes, if I approve B) No way"
+ }
+]
