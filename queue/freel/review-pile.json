@@ -1,0 +1,20 @@
+{
+ "id": "review-pile",
+ "ep": "029-review-pile",
+ "kind": "product",
+ "hook": [
+  "20 reviews",
+  "you never answered?"
+ ],
+ "keyword": "AGENTS",
+ "video": "https://autopilotoi.app/media/freel/review-pile.mp4",
+ "poster": "https://autopilotoi.app/media/freel/review-pile-poster.jpg",
+ "caption": {
+  "ig": "20 reviews you never answered? Type batch and paste them. The Review Desk drafts a short reply for each one in your voice: thanks for the good ones, calm answers for the bad. You read them and post them yourself. Sample cleaning business shown. $9.99, or all 4 owner tools for $24 at the link in bio. Comment AGENTS for the free starter.\n\n#smallbusiness #ai #claude #smallbusinessowner #googlereviews",
+  "other": "20 reviews you never answered? Type batch and paste them. The Review Desk drafts a short reply for each one in your voice: thanks for the good ones, calm answers for the bad. You read them and post them yourself. Sample cleaning business shown. $9.99, or all 4 owner tools for $24: https://autopilotoi.app/#tools\n\n#smallbusiness #ai #claude #smallbusinessowner #googlereviews"
+ },
+ "rendered_at": "2026-12-03T11:31:43+00:00",
+ "status": "rendered",
+ "gate": "pending",
+ "posts": []
+}

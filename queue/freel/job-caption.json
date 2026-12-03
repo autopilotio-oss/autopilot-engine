@@ -1,0 +1,20 @@
+{
+ "id": "job-caption",
+ "ep": "028-job-caption",
+ "kind": "product",
+ "hook": [
+  "Great job photo",
+  "and no idea what to write?"
+ ],
+ "keyword": "AGENTS",
+ "video": "https://autopilotoi.app/media/freel/job-caption.mp4",
+ "poster": "https://autopilotoi.app/media/freel/job-caption-poster.jpg",
+ "caption": {
+  "ig": "Great job photo and no idea what to write? Type caption and say what you did. Content Week writes 3 short captions in your voice, each ending with how to book. You pick one and post it yourself. Sample landscaping business shown. $9.99, or all 4 owner tools for $24 at the link in bio. Comment AGENTS for the free starter.\n\n#smallbusiness #ai #claude #smallbusinessowner #socialmedia",
+  "other": "Great job photo and no idea what to write? Type caption and say what you did. Content Week writes 3 short captions in your voice, each ending with how to book. You pick one and post it yourself. Sample landscaping business shown. $9.99, or all 4 owner tools for $24: https://autopilotoi.app/#tools\n\n#smallbusiness #ai #claude #smallbusinessowner #socialmedia"
+ },
+ "rendered_at": "2026-12-03T11:31:39+00:00",
+ "status": "rendered",
+ "gate": "pending",
+ "posts": []
+}
