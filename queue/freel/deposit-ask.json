@@ -1,0 +1,20 @@
+{
+ "id": "deposit-ask",
+ "ep": "030-deposit-ask",
+ "kind": "product",
+ "hook": [
+  "They want Saturday",
+  "but no deposit"
+ ],
+ "keyword": "AGENTS",
+ "video": "https://autopilotoi.app/media/freel/deposit-ask.mp4",
+ "poster": "https://autopilotoi.app/media/freel/deposit-ask-poster.jpg",
+ "caption": {
+  "ig": "They want your Saturday slot but don't want to pay a deposit. Type reply and paste their text, and the Front Desk Kit drafts a friendly answer from your own deposit and cancel rules, so you hold the line without sounding rude. You check it and send it yourself. Sample lawn care business shown. Comment AGENTS and I'll DM you the free Front Desk Starter.\n\n#smallbusiness #ai #claude #customerservice #smallbusinessowner",
+  "other": "They want your Saturday slot but don't want to pay a deposit. Type reply and paste their text, and the Front Desk Kit drafts a friendly answer from your own deposit and cancel rules, so you hold the line without sounding rude. You check it and send it yourself. Sample lawn care business shown. Free Front Desk Starter and the $39 Front Desk Kit at the link in bio.\n\n#smallbusiness #ai #claude #customerservice #smallbusinessowner"
+ },
+ "rendered_at": "2026-12-04T18:03:12+00:00",
+ "status": "rendered",
+ "gate": "pending",
+ "posts": []
+}
