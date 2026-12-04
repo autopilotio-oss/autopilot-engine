@@ -372,7 +372,7 @@
   "severity": "SEV-3"
  },
  "worker:tiktok_intel": {
-  "ok": true,
+  "ok": false,
   "severity": "SEV-4"
  },
  "worker:trend_scout": {
