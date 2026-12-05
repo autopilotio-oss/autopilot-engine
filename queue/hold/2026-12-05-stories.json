@@ -1,0 +1,57 @@
+[
+ {
+  "id": "story-2026-12-05-tip",
+  "group": "stories-2026-12-05",
+  "at": "2026-12-05T10:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-05-tip.jpg"
+  ],
+  "text": "AI tip: After any plan, ask: \"What am I missing?\""
+ },
+ {
+  "id": "story-2026-12-05-quiz",
+  "group": "stories-2026-12-05",
+  "at": "2026-12-05T12:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-05-quiz.jpg"
+  ],
+  "text": "Quiz: Best way to make AI sound like you?"
+ },
+ {
+  "id": "story-2026-12-05-answer",
+  "group": "stories-2026-12-05",
+  "at": "2026-12-05T14:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-05-answer.jpg"
+  ],
+  "text": "Quiz answer: Paste 2 real examples of your writing. {Show, don't tell.} Two real examples beat any description."
+ },
+ {
+  "id": "story-2026-12-05-fact",
+  "group": "stories-2026-12-05",
+  "at": "2026-12-05T16:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-05-fact.jpg"
+  ],
+  "text": "Everyday fix: Claude can help you fix it from a photo. Leaky faucet, tripped breaker, error code on the washer. Show it and ask for the steps."
+ },
+ {
+  "id": "story-2026-12-05-poll",
+  "group": "stories-2026-12-05",
+  "at": "2026-12-05T18:00:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-05-poll.jpg"
+  ],
+  "text": "Poll: When do you do admin work? A) Early morning B) Late at night"
+ }
+]
