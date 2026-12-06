@@ -1,0 +1,57 @@
+[
+ {
+  "id": "story-2026-12-06-tip",
+  "group": "stories-2026-12-06",
+  "at": "2026-12-06T10:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-06-tip.jpg"
+  ],
+  "text": "AI tip: Save your business info once in a Claude Project. Every chat inside it remembers your prices and rules."
+ },
+ {
+  "id": "story-2026-12-06-quiz",
+  "group": "stories-2026-12-06",
+  "at": "2026-12-06T12:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-06-quiz.jpg"
+  ],
+  "text": "Quiz: How often can you check your credit reports for free?"
+ },
+ {
+  "id": "story-2026-12-06-answer",
+  "group": "stories-2026-12-06",
+  "at": "2026-12-06T14:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-06-answer.jpg"
+  ],
+  "text": "Quiz answer: Every week. Every week, from all 3 bureaus, at {AnnualCreditReport.com.} Claude can read them and find errors."
+ },
+ {
+  "id": "story-2026-12-06-fact",
+  "group": "stories-2026-12-06",
+  "at": "2026-12-06T16:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-06-fact.jpg"
+  ],
+  "text": "Everyday fix: Claude can reply to a bad review for you. Paste the review. It writes a reply that sounds human, owns the problem and fixes it."
+ },
+ {
+  "id": "story-2026-12-06-poll",
+  "group": "stories-2026-12-06",
+  "at": "2026-12-06T18:00:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-06-poll.jpg"
+  ],
+  "text": "Poll: What would you automate first? A) Bookings B) Reviews"
+ }
+]
