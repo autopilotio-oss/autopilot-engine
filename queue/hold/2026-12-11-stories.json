@@ -1,0 +1,57 @@
+[
+ {
+  "id": "story-2026-12-11-tip",
+  "group": "stories-2026-12-11",
+  "at": "2026-12-11T10:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-11-tip.jpg"
+  ],
+  "text": "AI tip: Add this to the end of any request: \"Ask me 3 questions before you answer.\""
+ },
+ {
+  "id": "story-2026-12-11-quiz",
+  "group": "stories-2026-12-11",
+  "at": "2026-12-11T12:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-11-quiz.jpg"
+  ],
+  "text": "Quiz: Your card is at 29.99% APR. Best first move?"
+ },
+ {
+  "id": "story-2026-12-11-answer",
+  "group": "stories-2026-12-11",
+  "at": "2026-12-11T14:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-11-answer.jpg"
+  ],
+  "text": "Quiz answer: Call and ask for a lower rate. It doesn't always work, but asking {costs nothing.} Claude writes the call script in seconds."
+ },
+ {
+  "id": "story-2026-12-11-fact",
+  "group": "stories-2026-12-11",
+  "at": "2026-12-11T16:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-11-fact.jpg"
+  ],
+  "text": "Everyday fix: Claude can write the cancel message for you. Tell it the company and what you want. You get a short, firm message that's hard to argue with."
+ },
+ {
+  "id": "story-2026-12-11-poll",
+  "group": "stories-2026-12-11",
+  "at": "2026-12-11T18:00:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-11-poll.jpg"
+  ],
+  "text": "Poll: Would you let AI draft your replies? A) Yes, if I approve B) No way"
+ }
+]
