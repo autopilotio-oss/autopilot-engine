@@ -1,6 +1,6 @@
 # Daily report
 
-Generated 2026-12-11 11:13 UTC by `scripts/revenue/report_daily.py`. Ledger synced 2026-12-11T11:13:40Z.
+Generated 2026-12-12 06:13 UTC by `scripts/revenue/report_daily.py`. Ledger synced 2026-12-12T06:13:28Z.
 Financial truth is the Gumroad ledger. Test and $0 orders are excluded. Unknown attribution stays unknown.
 
 | Metric | Value | Source |
@@ -15,7 +15,7 @@ Financial truth is the Gumroad ledger. Test and $0 orders are excluded. Unknown 
 | Landing conversion | 0 orders / sessions MISSING (GoatCounter token not set) | ledger + GoatCounter |
 | Activation | 0/0 buyers | sales/activations.csv |
 | Attribution quality | 0/0 orders with a source | ledger UTMs |
-| System health | failing: meta_pixel_configured, worker:daily_pulse, worker:kit_sync, worker:monthly_review, worker:newsletter, worker:support_agent, worker:tiktok_intel, worker:weekly_sprint | state/health/status.json |
+| System health | failing: gumroad_sync_fresh, meta_pixel_configured, worker:daily_pulse, worker:kit_sync, worker:monthly_review, worker:newsletter, worker:support_agent, worker:tiktok_intel, worker:weekly_sprint | state/health/status.json |
 
 ## Outbound pilot (V3, draft only)
 - Leads researched: 10 · qualified or later: 6 · drafts waiting for approval: 1
