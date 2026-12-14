@@ -1,0 +1,57 @@
+[
+ {
+  "id": "story-2026-12-13-tip",
+  "group": "stories-2026-12-13",
+  "at": "2026-12-13T10:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-13-tip.jpg"
+  ],
+  "text": "AI tip: Snap a photo of a receipt and ask: \"Turn this into an expense list.\""
+ },
+ {
+  "id": "story-2026-12-13-quiz",
+  "group": "stories-2026-12-13",
+  "at": "2026-12-13T12:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-13-quiz.jpg"
+  ],
+  "text": "Quiz: Most nonprofit hospitals are required to have a..."
+ },
+ {
+  "id": "story-2026-12-13-answer",
+  "group": "stories-2026-12-13",
+  "at": "2026-12-13T14:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-13-answer.jpg"
+  ],
+  "text": "Quiz answer: Financial assistance policy. A {financial assistance policy.} Many people qualify and never ask. Comment BILL for the call script."
+ },
+ {
+  "id": "story-2026-12-13-fact",
+  "group": "stories-2026-12-13",
+  "at": "2026-12-13T16:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-13-fact.jpg"
+  ],
+  "text": "Everyday fix: Claude can find the catch in a contract. Upload it before you sign. Ask what could cost you money or lock you in."
+ },
+ {
+  "id": "story-2026-12-13-poll",
+  "group": "stories-2026-12-13",
+  "at": "2026-12-13T18:00:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-13-poll.jpg"
+  ],
+  "text": "Poll: When do you do admin work? A) Early morning B) Late at night"
+ }
+]
