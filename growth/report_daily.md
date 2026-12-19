@@ -1,6 +1,6 @@
 # Daily report
 
-Generated 2026-12-19 15:14 UTC by `scripts/revenue/report_daily.py`. Ledger synced 2026-12-19T15:14:28Z.
+Generated 2026-12-19 19:23 UTC by `scripts/revenue/report_daily.py`. Ledger synced 2026-12-19T19:23:28Z.
 Financial truth is the Gumroad ledger. Test and $0 orders are excluded. Unknown attribution stays unknown.
 
 | Metric | Value | Source |
