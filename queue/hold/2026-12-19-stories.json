@@ -1,0 +1,57 @@
+[
+ {
+  "id": "story-2026-12-19-tip",
+  "group": "stories-2026-12-19",
+  "at": "2026-12-19T10:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-19-tip.jpg"
+  ],
+  "text": "AI tip: Rule number one: Always read before you send. AI can be confidently wrong."
+ },
+ {
+  "id": "story-2026-12-19-quiz",
+  "group": "stories-2026-12-19",
+  "at": "2026-12-19T12:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-19-quiz.jpg"
+  ],
+  "text": "Quiz: Medical debt under $500. Does it show on your credit report?"
+ },
+ {
+  "id": "story-2026-12-19-answer",
+  "group": "stories-2026-12-19",
+  "at": "2026-12-19T14:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-19-answer.jpg"
+  ],
+  "text": "Quiz answer: No. The 3 bureaus don't report medical collections {under $500,} or paid ones. If you see one, dispute it."
+ },
+ {
+  "id": "story-2026-12-19-fact",
+  "group": "stories-2026-12-19",
+  "at": "2026-12-19T16:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-19-fact.jpg"
+  ],
+  "text": "Everyday fix: Claude can explain your lab results. Paste them in. Use it to prepare questions, then ask your doctor."
+ },
+ {
+  "id": "story-2026-12-19-poll",
+  "group": "stories-2026-12-19",
+  "at": "2026-12-19T18:00:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-19-poll.jpg"
+  ],
+  "text": "Poll: Would you let AI draft your replies? A) Yes, if I approve B) No way"
+ }
+]
