@@ -1,0 +1,57 @@
+[
+ {
+  "id": "story-2026-12-20-tip",
+  "group": "stories-2026-12-20",
+  "at": "2026-12-20T10:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-20-tip.jpg"
+  ],
+  "text": "AI tip: Paste any long email into Claude and type: \"Explain this in 3 sentences. What do I need to do?\""
+ },
+ {
+  "id": "story-2026-12-20-quiz",
+  "group": "stories-2026-12-20",
+  "at": "2026-12-20T12:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-20-quiz.jpg"
+  ],
+  "text": "Quiz: Who can legally remove accurate negative items from your credit report?"
+ },
+ {
+  "id": "story-2026-12-20-answer",
+  "group": "stories-2026-12-20",
+  "at": "2026-12-20T14:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-20-answer.jpg"
+  ],
+  "text": "Quiz answer: Nobody. {Nobody.} But errors can be disputed for free, and most negatives drop off after about 7 years."
+ },
+ {
+  "id": "story-2026-12-20-fact",
+  "group": "stories-2026-12-20",
+  "at": "2026-12-20T16:30:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-20-fact.jpg"
+  ],
+  "text": "Everyday fix: Claude can sort your spending for you. Paste a month of transactions. It groups them and shows where the money actually went."
+ },
+ {
+  "id": "story-2026-12-20-poll",
+  "group": "stories-2026-12-20",
+  "at": "2026-12-20T18:00:00-05:00",
+  "kind": "story",
+  "threads": false,
+  "media": [
+   "https://autopilotio-oss.github.io/autopilot-engine/media/stories/2026-12-20-poll.jpg"
+  ],
+  "text": "Poll: Claude or ChatGPT? A) Claude B) ChatGPT"
+ }
+]
