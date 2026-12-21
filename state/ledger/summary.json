@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:41:08Z",
+ "generated": "2026-12-21T00:48:39Z",
  "verified_orders_all_time": 0,
  "last_1d": {
   "orders": 0,
@@ -20,7 +20,7 @@
  "currencies": [],
  "notes": "Gumroad is the source of truth. Net = gross - Gumroad fee - refunds. Taxes are not included. Currencies are never mixed.",
  "sync": {
-  "ran": "2026-12-20T19:41:07Z",
+  "ran": "2026-12-21T00:48:38Z",
   "sales_api": "ok (1 page(s))",
   "products_api": "ok (10 products)",
   "new_events": 0
