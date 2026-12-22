@@ -320,7 +320,7 @@
   "severity": "SEV-3"
  },
  "revenue_ledger_fresh": {
-  "ok": true,
+  "ok": false,
   "severity": "SEV-2"
  },
  "simulated_failure": {
