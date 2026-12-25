@@ -128,7 +128,7 @@
   "severity": "SEV-1"
  },
  "gumroad_sync_fresh": {
-  "ok": true,
+  "ok": false,
   "severity": "SEV-2"
  },
  "landing_price:bookkeeping_sorter": {
@@ -240,7 +240,7 @@
   "severity": "SEV-2"
  },
  "page:front_desk": {
-  "ok": true,
+  "ok": false,
   "severity": "SEV-2"
  },
  "page:guide_after_hours": {
