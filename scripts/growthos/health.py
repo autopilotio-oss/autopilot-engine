@@ -286,10 +286,9 @@ if __name__ == "__main__":
     drill = os.environ.get("SIMULATE_FAILURE")
     res.append({"check": "simulated_failure", "ok": not drill, "severity": "SEV-2", "detail": ("drill: " + drill) if drill else "no drill running"})
     alerts = record(st, res)
-    if os.environ.get("GITHUB_TOKEN"):
+    if os.environ.get("GITHUB_TOKEN") and os.environ.get("ALERT_ISSUES") == "1":  # off: no issue activity, so no GitHub emails
         try:
-            print("github issues opened/closed:", heartbeat.push_alerts(os.path.join(HDIR, "alerts.jsonl"), st, os.environ.get("ALERT_ASSIGNEE", "autopilotio-oss"),
-                                                                        open_new=os.environ.get("ALERT_ISSUES") == "1"))
+            print("github issues opened/closed:", heartbeat.push_alerts(os.path.join(HDIR, "alerts.jsonl"), st, os.environ.get("ALERT_ASSIGNEE", "autopilotio-oss")))
         except Exception as e:
             print("alert push failed:", str(e)[:150])
     os.makedirs(HDIR, exist_ok=True)
