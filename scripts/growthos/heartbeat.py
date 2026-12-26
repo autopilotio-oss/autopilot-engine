@@ -69,7 +69,7 @@ def _gh(method, path, body=None):
         return json.loads(r.read() or "null")
 
 
-def push_alerts(alerts_path, store, owner, gh=_gh):
+def push_alerts(alerts_path, store, owner, gh=_gh, open_new=True):
     """Open one GitHub issue per unsent SEV-1/SEV-2 alert; close issues of resolved incidents.
     Marks an alert sent only when GitHub accepted the issue. Returns (opened, closed)."""
     if not os.path.exists(alerts_path):
@@ -78,7 +78,7 @@ def push_alerts(alerts_path, store, owner, gh=_gh):
     resolved = {e["payload"]["incident_id"] for e in store.of("incident.resolved")}
     opened = closed = 0
     for a in rows:
-        if a.get("issue") is None and not a.get("sent") and a["severity"] in ("SEV-1", "SEV-2") and a["incident_id"] not in resolved:
+        if open_new and a.get("issue") is None and not a.get("sent") and a["severity"] in ("SEV-1", "SEV-2") and a["incident_id"] not in resolved:
             try:
                 r = gh("POST", "/issues", {"title": f"[{a['severity']}] AUTOPILOT.OI: {a['check']}",
                                            "body": f"{a['detail']}\n\nIncident `{a['incident_id']}` at {a['at']}.\nRunbook: growth-os/RUNBOOKS.md\n"

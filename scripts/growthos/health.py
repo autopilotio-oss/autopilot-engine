@@ -288,7 +288,8 @@ if __name__ == "__main__":
     alerts = record(st, res)
     if os.environ.get("GITHUB_TOKEN"):
         try:
-            print("github issues opened/closed:", heartbeat.push_alerts(os.path.join(HDIR, "alerts.jsonl"), st, os.environ.get("ALERT_ASSIGNEE", "autopilotio-oss")))
+            print("github issues opened/closed:", heartbeat.push_alerts(os.path.join(HDIR, "alerts.jsonl"), st, os.environ.get("ALERT_ASSIGNEE", "autopilotio-oss"),
+                                                                        open_new=os.environ.get("ALERT_ISSUES") == "1"))
         except Exception as e:
             print("alert push failed:", str(e)[:150])
     os.makedirs(HDIR, exist_ok=True)
