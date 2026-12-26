@@ -3,9 +3,6 @@ name: Carousel photos
 # and dispatches this; it also runs when a request is pushed.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["queue/photos/**"]
 permissions:
   contents: write
 concurrency: { group: photos, cancel-in-progress: false }

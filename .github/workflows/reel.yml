@@ -5,9 +5,6 @@ on:
       spec:
         description: "Spec name in tools/reel (blank = every spec without a reel yet)"
         required: false
-  push:
-    branches: [main]
-    paths: ["tools/reel/*.py", "tools/reel/fr/**", ".github/workflows/reel.yml"]
 permissions:
   contents: write
 concurrency: reel

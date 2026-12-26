@@ -3,9 +3,6 @@ on:
   workflow_dispatch:
     inputs:
       ep: { description: "Episode in tools/demo/eps without .json (blank = newest without a video)", required: false }
-  push:
-    branches: [main]
-    paths: ["tools/demo/eps/*.json", "tools/demo/engine.html", ".github/workflows/demo.yml"]
 permissions:
   contents: write
   actions: write

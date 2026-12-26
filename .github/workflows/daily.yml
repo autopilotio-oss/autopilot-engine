@@ -1,7 +1,5 @@
 name: Collect stats and reply to comments
 on:
-  schedule:
-    - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write

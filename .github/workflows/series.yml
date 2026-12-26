@@ -3,9 +3,6 @@ on:
   workflow_dispatch:
     inputs:
       ep: { description: "Episode file name in tools/series/eps without .json (blank = every episode without a video)", required: false }
-  push:
-    branches: [main]
-    paths: ["tools/series/eps/*.json", "tools/series/engine.html", ".github/workflows/series.yml"]
 permissions:
   contents: write
 concurrency: series

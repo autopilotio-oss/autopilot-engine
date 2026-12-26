@@ -1,9 +1,6 @@
 name: Outbound sales line video
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["tools/outbound_video/script.json", "tools/outbound_video/engine.html", "tools/outbound_video/build.py", "tools/outbound_video/mix.py", "tools/outbound_video/rend.js", ".github/workflows/outbound_video.yml"]
 permissions:
   contents: write
 concurrency: outbound_video

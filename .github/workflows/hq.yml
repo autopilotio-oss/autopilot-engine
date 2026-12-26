@@ -1,9 +1,6 @@
 name: HQ ecosystem video
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["tools/hq/script.json", "tools/hq/engine.html", "tools/hq/build.py", "tools/hq/mix.py", ".github/workflows/hq.yml"]
 permissions:
   contents: write
 concurrency: hq

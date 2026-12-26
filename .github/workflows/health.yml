@@ -9,8 +9,6 @@ on:
         description: "Failure drill: text for a simulated SEV-2 check (empty = normal run)"
         required: false
         default: ""
-  schedule:
-    - cron: "11 * * * *"
 permissions:
   contents: write
   actions: write

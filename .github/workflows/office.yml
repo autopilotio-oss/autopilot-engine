@@ -1,9 +1,6 @@
 name: Office ecosystem video
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["tools/office/script.json", "tools/office/engine.html", "tools/office/build.py", "tools/office/mix.py", "tools/office/rend.js", ".github/workflows/office.yml"]
 permissions:
   contents: write
 concurrency: office

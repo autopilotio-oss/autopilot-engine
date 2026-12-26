@@ -1,8 +1,6 @@
 name: Revenue ledger (Gumroad + site numbers)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "53 */3 * * *"
 permissions:
   contents: write
 concurrency: revenue

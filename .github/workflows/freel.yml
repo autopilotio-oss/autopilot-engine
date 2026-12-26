@@ -5,8 +5,6 @@ on:
       eps: { description: "Episode stems in tools/freel/eps (space separated). Blank = next ones without a video", required: false }
       n: { description: "How many to render when eps is blank", required: false, default: "2" }
       voice_run: { description: "Reuse the voice tracks from an earlier run id (no new voice spend)", required: false }
-  schedule:
-    - cron: "7 9 * * *"
 permissions:
   contents: write
   actions: read

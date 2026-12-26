@@ -1,8 +1,6 @@
 name: Tests
 on:
-  push:
-    paths: ["scripts/**", "tools/guides/**", "tools/daily/**", "tests/**", "products/**", "config/**", ".github/workflows/ci.yml"]
-  pull_request:
+  workflow_dispatch:
 jobs:
   test:
     runs-on: ubuntu-latest
